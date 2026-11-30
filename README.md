@@ -1,3 +1,3 @@
 PERSONAL PORTFOLIO WEBSITE
 
-🌐 Live Website: # Personal Portfolio Website https://main--portfolio-new-website.netlify.app/
+🌐 Live demo: https://main--portfolio-new-website.netlify.app/
